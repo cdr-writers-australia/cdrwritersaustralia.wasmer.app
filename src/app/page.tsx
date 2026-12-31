@@ -1,69 +1,29 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import { APK, MAIN, apps, contacts } from "../lib/data";
+import { Links } from "../lib/ui";
+
+export const metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      <div className="hero">
+        <h1>CDR Writing App</h1>
+        <p className="lead">Prepare your Competency Demonstration Report for an Engineers Australia skills assessment, with help from the team in North Sydney.</p>
+        <a href={APK}>Install (APK)</a>
+        <a href={`${MAIN}#download`}>Download</a>
+        <a href="https://apkpure.com/p/org.cdrwritersaustralia.app">Visit on APKPure</a>
+      </div>
+      <h2>Where your CDR stands, and how we help</h2>
+      <ul className="rows">
+        <li><strong>Starting fresh:</strong> CDR writing, including career episodes, summary statement and CPD record.</li>
+        <li><strong>Already drafted:</strong> a CDR audit before you submit.</li>
+        <li><strong>Rejected:</strong> rejected CDR optimisation.</li>
+        <li><strong>Ready to lodge:</strong> help with the Engineers Australia portal, evidence and migration consultancy.</li>
+      </ul>
+      <h2>Get the app</h2>
+      <Links links={apps} />
+      <h2>Talk to us</h2>
+      <Links links={contacts} />
+    </>
   );
 }
