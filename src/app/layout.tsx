@@ -27,8 +27,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </nav>
         </header>
         <main>{children}</main>
-        <footer>
-          <p>CDR Writers Australia, {ADDRESS}. <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+                <footer>
+          <p>
+            We are a CDR writing app owned by{" "}
+            <a href={MAIN} rel="nofollow">CDR Writers Australia</a> - a subordinate unit of{" "}
+            <a href="https://cdraustralia.org/" rel="nofollow">CDR Australia</a> - the world’s #1 legit CDR writing firm.
+          </p>
+          <p>Official website: <a href={MAIN} rel="nofollow">{MAIN}</a></p>
+          <p>Parent brand: <a href="https://cdraustralia.org/" rel="nofollow">https://cdraustralia.org/</a></p>
+          <p>{ADDRESS}. <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
         </footer>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
       </body>
