@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: { default: "CDR Writers Australia App(s) Download for EA Skills Assessment", template: "%s | CDR Writers Australia" },
   description: "Get the CDR Writers Australia app for your Engineers Australia skills assessment: CDR writing, audit and rejected CDR help.",
   icons: { icon: "/favicon.ico" },
+  verification: {
+    google: "wsaSXsxjzLX8NLAOkPBzGOnoVTgxybUKMImyWwYRbx0",
+  },
 };
 const org = {
   "@context": "https://schema.org", "@type": "Organization", name: "CDR Writers Australia",
